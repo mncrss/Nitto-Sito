@@ -25,5 +25,4 @@ Il progetto non si limita alla replica dell'interfaccia originale (Home Page), m
 
 - **Backend**: PHP 8.x con framework **Laravel**
 - **Database**: MySQL (progettato tramite Migrations e relazioni Eloquent)
-- **Frontend**: Blade Template Engine, CSS3 (layout responsive), JavaScript
-- **Tools**: Composer per la gestione delle dipendenze, Git per il versionamento
+- **Frontend**: Blade Template Engine, CSS, JavaScript
